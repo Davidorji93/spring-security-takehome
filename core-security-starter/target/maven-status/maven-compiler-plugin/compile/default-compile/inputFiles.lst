@@ -1,0 +1,11 @@
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/config/CoreSecurityAutoConfiguration.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/config/CoreSecurityProperties.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/config/SecurityBeansConfig.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/exception/CustomAccessDeniedHandler.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/exception/CustomAuthenticationEntryPoint.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/filter/JwtAuthenticationFilter.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/filter/RequestLoggingFilter.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/model/ApiErrorResponse.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/model/AuthenticatedUser.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/service/JwtService.java
+/Users/apple/Downloads/spring-security-takehome/core-security-starter/src/main/java/com/example/securitystarter/service/UserDetailsResolver.java
